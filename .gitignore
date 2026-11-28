@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Supabase CLI local artifacts
+.supabase-home/
+supabase/.temp/
+
+# Vercel local
+.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db

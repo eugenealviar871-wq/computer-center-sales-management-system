@@ -1,0 +1,20 @@
+{
+  "name": "computer-center-sales-system",
+  "version": "1.0.0",
+  "description": "RAJ Computer Center Sales and Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^13.2.0",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0"
+  },
+  "devDependencies": {
+    "supabase": "^3.4.0"
+  }
+}
